@@ -9,7 +9,7 @@ php make_image.php             # no options: interactive menu; your choices are 
 
 Without `-i` a new image is created from the prompt. With `-i` the given image is modified as the prompt says; the original file is never changed.
 
-Requires `OPENROUTER_API_KEY` in the environment. Each image is billed to your account.
+**IMPORTANT:** requires `OPENROUTER_API_KEY` in the environment. Each image is billed to your account.
 
 ## Options
 
@@ -36,13 +36,13 @@ Requires `OPENROUTER_API_KEY` in the environment. Each image is billed to your a
 Create a new image, or modify an existing one:
 
 ```bash
-./make_image.sh -f 1080x916 -t jpg -p "A lighthouse in a storm, oil painting"
-./make_image.sh -i photo.jpg -p "Make it winter, with snow on the roofs"
+php make_image.php -f 1080x916 -t jpg -p "A lighthouse in a storm, oil painting"
+php make_image.php -i photo.jpg -p "Make it winter, with snow on the roofs"
 ```
 
 Generate a detailed prompt file, then use it:
 
 ```bash
-./make_image.sh -i photo.jpg -p "Make it winter" -g winter.txt
-./make_image.sh -i photo.jpg -p winter.txt
+php make_image.php -i photo.jpg -p "Make it winter" -g winter.txt
+php make_image.php -i photo.jpg -p winter.txt
 ```
